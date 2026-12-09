@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+*.pem
+*.crt
+*.key
+.DS_Store
+# Sesion exportada de Claude: no se sube
+session-export-*.zip
+*.zip
